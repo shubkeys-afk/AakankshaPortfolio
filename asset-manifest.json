@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/AakankshaPortfolio/static/css/main.6b68ca3d.css",
+    "main.js": "/AakankshaPortfolio/static/js/main.b30096ef.js",
+    "static/js/453.ace21015.chunk.js": "/AakankshaPortfolio/static/js/453.ace21015.chunk.js",
+    "static/media/space-bg.png": "/AakankshaPortfolio/static/media/space-bg.1757ef2ee366471a2cf9.png",
+    "static/media/paper3.png": "/AakankshaPortfolio/static/media/paper3.0be4fee6090b8ab9b7e5.png",
+    "static/media/leaf.png": "/AakankshaPortfolio/static/media/leaf.ff2616f664c8c0ceab91.png",
+    "static/media/cert1.png": "/AakankshaPortfolio/static/media/cert1.ebc150b9c01e9d5e77aa.png",
+    "static/media/paper2.png": "/AakankshaPortfolio/static/media/paper2.b94268eb85bd5129a2ee.png",
+    "static/media/emotion.png": "/AakankshaPortfolio/static/media/emotion.eabfc16e7a146ab15778.png",
+    "static/media/suicide.png": "/AakankshaPortfolio/static/media/suicide.9c86cd7138a398c45fa5.png",
+    "static/media/cert3.png": "/AakankshaPortfolio/static/media/cert3.895c734749603e4315ba.png",
+    "static/media/cert4.png": "/AakankshaPortfolio/static/media/cert4.8d7dca28741f070f6a8d.png",
+    "static/media/paper1.png": "/AakankshaPortfolio/static/media/paper1.a9b5fdae5e25555a324d.png",
+    "static/media/cert8.png": "/AakankshaPortfolio/static/media/cert8.aacce4e38e28a04b7519.png",
+    "static/media/cert6.png": "/AakankshaPortfolio/static/media/cert6.7e1e5a0424fe92b7147c.png",
+    "static/media/cert16.png": "/AakankshaPortfolio/static/media/cert16.50e9048fd431ed9f69ae.png",
+    "static/media/CV_ASingh1.pdf": "/AakankshaPortfolio/static/media/CV_ASingh1.4a5f5030677d2380076b.pdf",
+    "static/media/cert14.png": "/AakankshaPortfolio/static/media/cert14.d1a9322b6b5fc0a26118.png",
+    "static/media/cert13.png": "/AakankshaPortfolio/static/media/cert13.cd535e73b3e4223b57c1.png",
+    "static/media/codeEditor.png": "/AakankshaPortfolio/static/media/codeEditor.1b585492490c8c1cace9.png",
+    "static/media/cert11.png": "/AakankshaPortfolio/static/media/cert11.045935a2a086362de22d.png",
+    "static/media/cert12.png": "/AakankshaPortfolio/static/media/cert12.be7cd3555fc2a6891a0b.png",
+    "static/media/blog.png": "/AakankshaPortfolio/static/media/blog.fb8ab7f271a937d5fc01.png",
+    "static/media/cert10.png": "/AakankshaPortfolio/static/media/cert10.0378b5f9cb6a389b8edd.png",
+    "static/media/cert9.png": "/AakankshaPortfolio/static/media/cert9.af76d088d1dd07e6d2c9.png",
+    "static/media/cert5.png": "/AakankshaPortfolio/static/media/cert5.c250930f65a91e7c009b.png",
+    "static/media/cert7.png": "/AakankshaPortfolio/static/media/cert7.0609f92ddc09eb2a22d5.png",
+    "static/media/cert15.png": "/AakankshaPortfolio/static/media/cert15.e963c0185a8666d17b49.png",
+    "static/media/cert2.png": "/AakankshaPortfolio/static/media/cert2.0b4038e8fba132f411d5.png",
+    "static/media/chatify.png": "/AakankshaPortfolio/static/media/chatify.7206044e0b5cdad44726.png",
+    "static/media/pre.svg": "/AakankshaPortfolio/static/media/pre.d4812f51c8c80976eaab.svg",
+    "index.html": "/AakankshaPortfolio/index.html",
+    "main.6b68ca3d.css.map": "/AakankshaPortfolio/static/css/main.6b68ca3d.css.map",
+    "main.b30096ef.js.map": "/AakankshaPortfolio/static/js/main.b30096ef.js.map",
+    "453.ace21015.chunk.js.map": "/AakankshaPortfolio/static/js/453.ace21015.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6b68ca3d.css",
+    "static/js/main.b30096ef.js"
+  ]
+}
