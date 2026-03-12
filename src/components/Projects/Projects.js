@@ -8,6 +8,10 @@ import editor from "../../Assets/Projects/codeEditor.png";
 import chatify from "../../Assets/Projects/chatify.png";
 import suicide from "../../Assets/Projects/suicide.png";
 import bitsOfCode from "../../Assets/Projects/blog.png";
+import paper from "../../Assets/Projects/paper1.png";
+import paper2 from "../../Assets/Projects/paper2.png";
+import cert8 from "../../Assets/Certifications/cert8.png";
+import paper3 from "../../Assets/Projects/paper3.png";
 
 function Projects() {
   return (
@@ -18,73 +22,50 @@ function Projects() {
           My Recent <strong className="purple">Works </strong>
         </h1>
         <p style={{ color: "white" }}>
-          Here are a few projects I've worked on recently.
+          Here are my recent research papers I've worked on.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={chatify}
+              imgPath={paper}
               isBlog={false}
-              title="Chatify"
-              description="Personal Chat Room or Workspace to share resources and hangout with friends build with react.js, Material-UI, and Firebase. Have features which allows user for realtime messaging, image sharing as well as supports reactions on messages."
-              ghLink="https://github.com/soumyajit4419/Chatify"
-              demoLink="https://chatify-49.web.app/"
+              title="Toroidal Mobile Habitat for Martian Exploration"
+              description="This paper details the design of a mobile toroidal-shaped home utilizing inflatable systems to provide a lightweight and rapidly deployable living space for four astronauts on Mars. The research focuses on integrating vital life-support systems with a puncture-resistant, radiation-shielded structure that can traverse the Martian terrain for long-duration scientific missions."
+              ghLink="https://www.linkedin.com/in/aakanksha1801/"
+              readMoreLink="https://drive.google.com/file/d/1r3Y9aCp1H-bMJRD70uHeWXbQjdsdL-Qc/view?usp=sharing"
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={bitsOfCode}
+              imgPath={paper2}
               isBlog={false}
-              title="Bits-0f-C0de"
-              description="My personal blog page build with Next.js and Tailwind Css which takes the content from makdown files and renders it using Next.js. Supports dark mode and easy to write blogs using markdown."
-              ghLink="https://github.com/soumyajit4419/Bits-0f-C0de"
-              demoLink="https://blogs.soumya-jit.tech/"
+              title="On-Orbit Servicing Missions and 6-DOF Space Simulator Development - ISRO"
+              description="This research paper evaluates the feasibility of an on-orbit satellite servicer for the Bhartiya Antariksha Station using GMAT simulations to optimize fuel and mission costs. Additionally, it details the design and CFD analysis of a 6-DOF dynamic simulator using air bearings to provide a ground-based platform for testing robotic arm performance in simulated microgravity."
+              ghLink="https://www.linkedin.com/in/aakanksha1801/"
+              readMoreLink="https://drive.google.com/file/d/1DZcRNcqNCy8jmmzD2u-jQ2Tl32iPn17z/view?usp=sharing"
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={editor}
+              imgPath={cert8}
               isBlog={false}
-              title="Editor.io"
-              description="Online code and markdown editor build with react.js. Online Editor which supports html, css, and js code with instant view of website. Online markdown editor for building README file which supports GFM, Custom Html tags with toolbar and instant preview.Both the editor supports auto save of work using Local Storage"
-              ghLink="https://github.com/soumyajit4419/Editor.io"
-              demoLink="https://editor.soumya-jit.tech/"              
+              title="Hindustan Aeronautics Limited (HAL)"
+              description="Worked on the structural assembly and wing analysis of the Dornier Do-228, using Siemens NX and ANSYS CFX to model and evaluate aerodynamic performance under multiple flight conditions. Conducted 108 CFD simulations analyzing the aerodynamic impact of a GunPod installation, observing increased drag, reduced lift, earlier stall, and significant side-force changes due to asymmetric wing loading."
+              ghLink="https://www.linkedin.com/in/aakanksha1801/"
+              readMoreLink="https://drive.google.com/file/d/1UdjcGJxZnQJvXAG_Bj0ssxEogfNe43_5/view?usp=sharing"              
             />
           </Col>
 
           <Col md={4} className="project-card">
             <ProjectCard
-              imgPath={leaf}
+              imgPath={paper3}
               isBlog={false}
-              title="Plant AI"
-              description="Used the plant disease dataset from Kaggle and trained a image classifer model using 'PyTorch' framework using CNN and Transfer Learning with 38 classes of various plant leaves. The model was successfully able to detect diseased and healthy leaves of 14 unique plants. I was able to achieve an accuracy of 98% by using Resnet34 pretrained model."
-              ghLink="https://github.com/soumyajit4419/Plant_AI"
-              demoLink="https://plant49-ai.herokuapp.com/"
-            />
-          </Col>
-
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={suicide}
-              isBlog={false}
-              title="Ai For Social Good"
-              description="Using 'Natural Launguage Processing' for the detection of suicide-related posts and user's suicide ideation in cyberspace  and thus helping in sucide prevention."
-              ghLink="https://github.com/soumyajit4419/AI_For_Social_Good"
-              // demoLink="https://www.youtube.com/watch?v=dQw4w9WgXcQ&ab_channel=RickAstley" <--------Please include a demo link here
-            />
-          </Col>
-
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={emotion}
-              isBlog={false}
-              title="Face Recognition and Emotion Detection"
-              description="Trained a CNN classifier using 'FER-2013 dataset' with Keras and tensorflow backened. The classifier sucessfully predicted the various types of emotions of human. And the highest accuracy obtained with the model was 60.1%.
-              Then used Open-CV to detect the face in an image and then pass the face to the classifer to predict the emotion of a person."
-              ghLink="https://github.com/soumyajit4419/Face_And_Emotion_Detection"
-              // demoLink="https://blogs.soumya-jit.tech/"      <--------Please include a demo link here 
+              title="CubeSat IOTA SQUARE: Forest Fire Detection and Mitigation"
+              description="This report details the design and fabrication of a compact 1U CubeSat IOTA SQUARE developed by students to make the space exploration more accessible. The mission focuses on environmental preservation by utilizing heat-sensing technology to detect forest fire risks and rising temperatures, providing a proactive tool to combat global warming and ozone depletion."
+              ghLink="https://www.linkedin.com/in/aakanksha1801/"
+              readMoreLink="https://drive.google.com/file/d/1DeVjPOM72blVAsInBN4jypr11PBXwSPU/view?usp=sharing"              
             />
           </Col>
         </Row>

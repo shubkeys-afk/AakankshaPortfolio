@@ -8,27 +8,29 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi everyone! I’m <span className="purple">Soumyajit Behera</span>{" "}
-            from <span className="purple">Bhubaneswar, India</span>.
+            Hi everyone! I’m <span className="purple">Aakanksha Singh</span> from{" "}
+            <span className="purple">Muzaffarnagar, India</span>.
             <br />
-            I’m currently working as a{" "}
-            <span className="purple">Software Developer</span> at{" "}
-            <span className="purple">Juspay</span>.
-            <br />I hold an Integrated M.Sc. (IMSc) in{" "}
-            <span className="purple">Mathematics and Computing</span> from{" "}
-            <span className="purple">BIT Mesra</span>.
+            I am currently a{" "}
+            <span className="purple">
+              Master’s student in Aerospace Engineering
+            </span>{" "}
+            at{" "}
+            <span className="purple">
+              University of Illinois Urbana-Champaign, USA
+            </span>.
             <br />
             <br />
-            Outside of coding, I love engaging in activities that keep me
-            creative and inspired:
+            To know more about my academic background, experience, and projects,
+            please refer to my LinkedIn profile.
           </p>
 
           <ul>
             <li className="about-activity">
-              <ImPointRight /> Playing Games 🎮
+              <ImPointRight /> Exploring Aerospace Technologies ✈️
             </li>
             <li className="about-activity">
-              <ImPointRight /> Writing Tech Blogs ✍️
+              <ImPointRight /> Writing and Reading Technical Content 📚
             </li>
             <li className="about-activity">
               <ImPointRight /> Traveling and Exploring New Places 🌍
@@ -36,9 +38,18 @@ function AboutCard() {
           </ul>
 
           <p style={{ color: "rgb(155 126 172)" }}>
-            "Strive to build things that make a difference!"{" "}
+            "Always curious to explore technology and innovation."
           </p>
-          <footer className="blockquote-footer">Soumyajit</footer>
+
+          <footer className="blockquote-footer">
+            <a
+              href="https://www.linkedin.com/in/aakanksha1801/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn Profile
+            </a>
+          </footer>
         </blockquote>
       </Card.Body>
     </Card>

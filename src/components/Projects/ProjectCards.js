@@ -15,11 +15,21 @@ function ProjectCards(props) {
         </Card.Text>
         <Button variant="primary" href={props.ghLink} target="_blank">
           <BsGithub /> &nbsp;
-          {props.isBlog ? "Blog" : "GitHub"}
+          {props.isBlog ? "Blog" : "LinkedIn"}
         </Button>
         {"\n"}
         {"\n"}
-
+        {props.readMoreLink && (
+          <a
+            href={props.readMoreLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn-primary"
+            style={{ marginLeft: "10px" }}
+          >
+            Read More
+          </a>
+        )}
         {/* If the component contains Demo link and if it's not a Blog then, it will render the below component  */}
 
         {!props.isBlog && props.demoLink && (

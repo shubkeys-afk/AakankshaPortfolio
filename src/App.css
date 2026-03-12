@@ -1,38 +1,338 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.about-section {
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding-top: 100px;
+  background: linear-gradient(135deg,#020024,#090979,#00d4ff);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.purple{
+  color: #c770f0;
+  font-weight: 500;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.about-title{
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.highlight{
+  color: #00eaff;
+}
+
+.profile-img{
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(0,212,255,0.5);
+}
+
+.quote-card-view{
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 25px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.about-img {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-img {
+  width: 260px;
+  border-radius: 20px;
+}
+
+.typewriter-text {
+  color: #00eaff;   /* same highlight blue from About page */
+  font-weight: 600;
+  font-size: 1.8rem;
+}
+
+.typewriter-text {
+  color: #c770f0;
+  font-weight: 600;
+  font-size: 1.8rem;
+}
+
+/* HOME BACKGROUND */
+/* HOME SECTION WRAPPER */
+.home-section {
+  position: relative;
+  z-index: -1;
+  background-image: url("./Assets/space-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center; /* Vertical center */
+  justify-content: center; /* Horizontal center */
+}
+
+/* HERO CONTAINER */
+.hero-container {
+  padding: 20px;
+  width: 100% !important;
+  text-align: center; /* Ensures text inside aligns to center */
+}
+
+/* GREETING */
+.hero-greeting {
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  font-weight: 400;
+  color: #cfd8ff;
+}
+
+/* NAME */
+.hero-name {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.highlight {
+  color: #00eaff; /* The bright blue from your screenshot */
+}
+
+/* TYPEWRITER WRAPPER */
+.hero-type {
+  margin-top: 30px;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  color: white !important;
+  font-weight: 400;
+  letter-spacing: 1px;
+  display: flex;
+  justify-content: center; /* Centers the typewriter text */
+}
+
+/* Fix for Typewriter Library specifically */
+.Typewriter__wrapper {
+  text-align: center;
+}
+
+/* IMAGE POSITION (Updated for Home2 or About) */
+.myAvtar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.profile-image {
+  max-width: 280px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 234, 255, 0.3);
+}
+/* HEADINGS */
+
+.heading {
+  font-size: 2.3rem;
+  font-weight: 500;
+}
+
+.heading-name {
+  font-size: 2.7rem;
+  font-weight: 600;
+}
+
+.main-name {
+  color: #00eaff;
+}
+
+/* TYPEWRITER */
+.typewriter-container{
+  margin-top:25px;
+  text-align:center;
+}
+
+.Typewriter__wrapper{
+  color:white !important;
+  font-size:0.9rem;
+  letter-spacing:1px;
+}
+
+.Typewriter__cursor{
+  color:white !important;
+}
+/* HERO IMAGE */
+
+.hero-img{
+  max-height: 420px;
+  filter: drop-shadow(0 0 20px rgba(0,212,255,0.6));
+}
+
+/* SOCIAL SECTION */
+
+.social-section{
+  padding-top: 50px;
+  padding-bottom: 80px;
+}
+
+.home-about-social-links{
+  list-style: none;
+  padding: 0;
+}
+
+.home-social-icons{
+  font-size: 2rem;
+  color: #00eaff;
+  transition: 0.3s;
+}
+
+.home-social-icons:hover{
+  color: #c770f0;
+  transform: scale(1.2);
+}
+
+.space-blue {
+  color: #0077ff;
+  font-weight: 600;
+}
+
+.home-about-section {
+  background-color: #343232;
+  color: #000;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.home-about-description h1 {
+  color: white;
+}
+
+/* ABOUT HEADING */
+
+.about-heading{
+  font-size: 2.6em;
+  margin-bottom: 25px;
+}
+
+/* SPACE BLUE HIGHLIGHT */
+
+.space-blue{
+  color: #0077ff;
+  font-weight: 600;
+}
+
+/* IMAGE POSITION */
+
+.myAvtar {
+  display: flex;
+  justify-content: center; /* Changed from flex-end to center */
+}
+
+/* IMAGE STYLE */
+
+.profile-image{
+  width: 280px;
+  border-radius: 20px; /* curved corners */
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+}
+
+/* HERO SECTION */
+/* HERO CONTAINER */
+
+.hero-container{
+  position:relative;
+  z-index:2;
+}
+
+/* GREETING */
+
+/* GREETING */
+
+.hero-greeting{
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  font-weight: 400;
+  color: #cfd8ff;
+  text-align: center;
+}
+
+/* NAME */
+
+.hero-name{
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  font-weight: 700;
+  margin-top: 0;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+/* HIGHLIGHT */
+
+.highlight{
+  color:#3ea6ff;
+}
+
+/* TYPEWRITER */
+
+.hero-type{
+  margin-top:20px;
+  font-size:0.8rem;   /* smaller text */
+  color:white !important;        /* white text */
+  font-weight:400;
+  letter-spacing:1px;
+}
+
+/* SOCIAL */
+
+.hero-social{
+  margin-top:40px;
+}
+
+/* ICON */
+
+.hero-icon{
+  font-size:2.2rem;
+  color:#3ea6ff;
+  transition:all 0.3s ease;
+}
+
+.hero-icon:hover{
+  transform:scale(1.2);
+  color:white;
+}
+
+/* Ensure the column itself is centered and full width */
+.hero-text {
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important; /* Centers items horizontally in flex */
+  justify-content: center !important;
+  text-align: center !important; /* Centers text lines */
+  width: 100% !important;
+}
+
+/* Specifically target the typewriter container */
+.hero-type {
+  padding-top: 10px;
+  padding-bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center; /* Centers the typewriter cursor/wrapper */
+  text-align: center !important;
+}
+
+/* Force the typewriter library's internal span to center */
+.Typewriter__wrapper {
+  text-align: center !important;
+  display: inline-block;
+}
+
+/* Remove any potential right-side pushing from the home section */
+.home-section {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  overflow-x: hidden; /* Prevents unwanted horizontal scrolling */
 }
